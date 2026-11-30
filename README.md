@@ -5,7 +5,7 @@ This repository stores the dataset introduced in the 'Accurate 3D Automatic Anno
 3D detection of traffic management objects, such as traffic lights and road signs, is vital for self-driving cars, particularly for address-to-address navigation where vehicles encounter numerous intersections with these static objects. We introduce a novel method for automatically generating accurate and temporally consistent 3D bounding box annotations for traffic lights and signs, effective up to a range of 200 meters. These annotations are suitable for training real-time models used in self-driving cars, which need a large amount of training data. The proposed method relies only on RGB images with 2D bounding boxes of traffic management objects, which can be automatically obtained using an off-the-shelf image-space detector neural network, along with GNSS/INS data, eliminating the need for LiDAR point cloud data.
 
 ### Download
-The dataset is made freely available for non-commercial research purposes only. The full dataset (~107 GB) can be downloaded from this [link](https://aimotive-dataset.s3.amazonaws.com/aimotive_tl_ts_dataset.zip).
+<!-- The dataset is made freely available for non-commercial research purposes only. The full dataset (~107 GB) can be downloaded from this [link](https://aimotive-dataset.s3.amazonaws.com/aimotive_tl_ts_dataset.zip).
 Another option is to use wget for downloading.
 ```
 wget https://aimotive-dataset.s3.amazonaws.com/aimotive_tl_ts_dataset.zip
@@ -15,6 +15,9 @@ Yet another option is [AWS Command Line Interface](https://aws.amazon.com/cli/).
 aws s3 cp --no-sign-request s3://aimotive-dataset/aimotive_tl_ts_dataset.zip .
 ```
 [Kaggle](https://www.kaggle.com/datasets/tamasmatuszka/aimotive-3d-traffic-light-and-sign-dataset/) provides an alternative option for using the dataset.
+-->
+
+The dataset is temporarily unavailable here and on Kaggle, but it will be republished soon.
 
 ### Dataset loader and renderer
 A dataset renderer and a PyTorch data loader example can be found in this [repository](https://github.com/aimotive/aimotive-dataset-loader/tree/aimotive-tlts-dataset-loader).
